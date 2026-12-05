@@ -1,0 +1,3 @@
+C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build/CMakeFiles/uarms.dir
+C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build/CMakeFiles/edit_cache.dir
+C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build/CMakeFiles/rebuild_cache.dir

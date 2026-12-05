@@ -1,0 +1,104 @@
+[
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Admin.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Admin.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Admin.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Admin.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\AuthService.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\AuthService.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/AuthService.cpp",
+  "output": "CMakeFiles/uarms.dir/src/AuthService.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Course.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Course.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Course.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Course.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\DatabaseConnection.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\DatabaseConnection.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/DatabaseConnection.cpp",
+  "output": "CMakeFiles/uarms.dir/src/DatabaseConnection.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Department.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Department.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Department.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Department.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Enrollment.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Enrollment.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Enrollment.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Enrollment.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Faculty.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Faculty.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Faculty.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Faculty.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Fee.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Fee.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Fee.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Fee.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Grade.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Grade.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Grade.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Grade.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\GraduationService.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\GraduationService.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/GraduationService.cpp",
+  "output": "CMakeFiles/uarms.dir/src/GraduationService.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Payment.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Payment.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Payment.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Payment.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Person.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Person.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Person.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Person.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Programme.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Programme.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Programme.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Programme.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\ReportGenerator.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\ReportGenerator.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/ReportGenerator.cpp",
+  "output": "CMakeFiles/uarms.dir/src/ReportGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Student.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Student.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Student.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Student.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\Transcript.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\Transcript.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/Transcript.cpp",
+  "output": "CMakeFiles/uarms.dir/src/Transcript.cpp.obj"
+},
+{
+  "directory": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/uarms.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\uarms.dir\\src\\main.cpp.obj -c \"C:\\Users\\HOME PC\\OneDrive\\Desktop\\CS\\3rd Year\\Intermediate Computer Programming\\UARMS\\UARMS-G16\\src\\main.cpp\"",
+  "file": "C:/Users/HOME PC/OneDrive/Desktop/CS/3rd Year/Intermediate Computer Programming/UARMS/UARMS-G16/src/main.cpp",
+  "output": "CMakeFiles/uarms.dir/src/main.cpp.obj"
+}
+]

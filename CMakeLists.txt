@@ -21,7 +21,10 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 # Folder where Connector/C++ is installed. Change the default if yours
 # is different, or pass it when configuring:
 #   -DMYSQLCPPCONN_DIR="C:/Program Files/MySQL/MySQL Connector C++ 8.0"
-set(MYSQLCPPCONN_DIR "C:/Users/user/Downloads/mysql-connector-c++-26.10.0-winx64/mysql-connector-c++-26.10.0-winx64"
+# set(MYSQLCPPCONN_DIR "C:/Users/user/Downloads/mysql-connector-c++-26.10.0-winx64/mysql-connector-c++-26.10.0-winx64"
+#    CACHE PATH "Install folder of MySQL Connector/C++")
+
+set(MYSQLCPPCONN_DIR "C:/Users/HOME PC/OneDrive/Desktop/CS/mysql-connector-c++-26.7.0-winx64"
     CACHE PATH "Install folder of MySQL Connector/C++")
 
 # Folder with the headers (it contains mysql_driver.h and cppconn/).
